@@ -13,9 +13,10 @@
 
 ## Computationally derived metadata
 - Word frequencies -- "function" words, primary vocabulary words, all words(?)
-- LDA topic models
+- LDA topic models -- may need to be curated, however
 - Shannon entropy of text
 - Other stylometric features
+- Document length
 - Text reuse analysis via "fuzzy" matching (somewhat computationally expensive)
 
 ## Other ideas:
